@@ -1,0 +1,33 @@
+{
+  "name": "base-documentation-exercises",
+  "version": "1.0.0",
+  "description": "Base Documentation Exercise Contracts - Complete implementation of all 13 learning exercises",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network baseSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "base",
+    "smart-contracts",
+    "erc20",
+    "erc721",
+    "inheritance",
+    "mappings",
+    "structs",
+    "base-documentation"
+  ],
+  "author": "Base Documentation Exercise Reference Implementation",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.2"
+  }
+}
